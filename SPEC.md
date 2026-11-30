@@ -22,7 +22,7 @@ La primera versión mostrará un único período ficticio, noviembre de 2026, si
 
 Estética SaaS profesional y minimalista: navegación oscura, fondo general gris claro, superficies blancas y acentos de color discretos. Priorizar legibilidad, alineación y densidad de información adecuada para consultar resultados.
 
-1. **Navegación:** nombre del dashboard y enlaces internos a Resumen, Productos, Plataformas y Campañas. En móvil se sitúa arriba; en escritorio, a la izquierda.
+1. **Navegación:** nombre del dashboard y enlaces internos a Resumen, Productos, Plataformas y Campañas. En móvil y tablet se sitúa arriba, con la marca y los enlaces en filas separadas; en escritorio, a la izquierda.
 2. **Cabecera:** título «Resumen de rendimiento» y referencia al período ficticio.
 3. **KPIs:** ventas generadas, ingresos por comisiones, conversiones, tasa de conversión sobre alcance y engagement rate.
 4. **Drivers:** rendimiento por plataforma, rendimiento por producto y embudo de conversión.
@@ -55,7 +55,7 @@ Los paneles pueden emplear barras estáticas construidas con utilidades de Tailw
 
 | Zona | Móvil | Tablet (`md`) | Escritorio (`lg` y superior) |
 |---|---|---|---|
-| Navegación | Superior y horizontal; desplazable si es necesario | Superior | Lateral |
+| Navegación | Superior, con marca y enlaces en filas separadas; enlaces en una sola línea y desplazables si es necesario | Igual que en móvil | Lateral y vertical |
 | KPIs | Una columna; dos desde `sm` | Dos columnas | Tres; cinco desde `2xl` |
 | Drivers | Una columna | Dos columnas | Tres columnas |
 | Tablas y alertas | Apiladas | Apiladas | Productos y plataformas en dos columnas; campañas y alertas debajo |
@@ -63,7 +63,7 @@ Los paneles pueden emplear barras estáticas construidas con utilidades de Tailw
 Utilidades de layout propuestas:
 
 - Estructura: `grid`, `lg:grid-cols-12`, `lg:col-span-2` y `lg:col-span-10`.
-- Navegación: `flex`, `overflow-x-auto`, `lg:flex-col` y `lg:overflow-visible`.
+- Navegación: `flex`, `flex-col`, `flex-nowrap`, `gap-1`, `overflow-x-auto`, `lg:flex-col` y `lg:overflow-visible`. Los enlaces usan `whitespace-nowrap`, `px-2` y `text-sm` en móvil y tablet; en escritorio recuperan `lg:px-3` y `lg:text-base`.
 - KPIs: `grid`, `grid-cols-1`, `sm:grid-cols-2`, `lg:grid-cols-3` y `2xl:grid-cols-5`.
 - Drivers: `grid`, `grid-cols-1`, `md:grid-cols-2` y `lg:grid-cols-3`.
 - Tablas: `grid`, `grid-cols-1`, `lg:grid-cols-2` y `overflow-x-auto`.
