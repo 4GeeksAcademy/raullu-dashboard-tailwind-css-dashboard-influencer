@@ -4,7 +4,7 @@
 
 Crear un dashboard estático para consultar el rendimiento de una influencer que promociona tres productos en Instagram, TikTok y YouTube. Los datos de este documento son ficticios y constituyen la referencia única para todos los componentes.
 
-La primera versión mostrará un único período ficticio, sin fechas concretas ni comparaciones con períodos anteriores. No se conectará a servicios externos de datos ni incluirá filtros, gráficos interactivos o acciones que aparenten funcionar sin hacerlo.
+La primera versión mostrará un único período ficticio, noviembre de 2026, sin comparaciones con períodos anteriores. No se conectará a servicios externos de datos ni incluirá filtros, gráficos interactivos o acciones que aparenten funcionar sin hacerlo.
 
 ## Restricciones técnicas
 
@@ -105,6 +105,8 @@ Cada campaña promociona un producto en las tres plataformas. Las cifras de esta
 | TikTok | 90 | 60 | 30 | 180 |
 | YouTube | 40 | 40 | 20 | 100 |
 | **Total** | **250** | **170** | **90** | **510** |
+
+Los estados de las campañas son ilustrativos: A activa, B finalizada y C pausada. El período de actividad mostrado es noviembre de 2026; no se han definido fechas concretas de inicio ni de fin.
 
 ### Rendimiento por plataforma
 
