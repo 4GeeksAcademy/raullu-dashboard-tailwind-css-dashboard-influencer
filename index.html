@@ -172,8 +172,62 @@
           </article>
         </div>
       </section>
-      <div id="campanas">
-        <section id="productos" aria-label="Detalles operacionales"></section>
+      <div id="campanas" class="min-w-0">
+        <section id="productos" aria-labelledby="titulo-detalles" class="min-w-0">
+          <h2 id="titulo-detalles" class="mb-4 text-lg font-semibold text-gray-900">Detalles operacionales</h2>
+          <article class="min-w-0 rounded-lg border border-gray-200 bg-white p-5 shadow-sm">
+            <h3 class="text-base font-semibold text-gray-900">Rendimiento por producto</h3>
+            <div class="mt-4 overflow-x-auto">
+              <table class="w-full min-w-max text-sm">
+                <caption class="sr-only">Rendimiento por producto durante el período de análisis</caption>
+                <thead class="bg-gray-50 text-gray-600">
+                  <tr>
+                    <th scope="col" class="px-4 py-3 text-left font-medium">Producto</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">Precio unitario</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">Unidades vendidas</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">Ventas generadas</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">Comisiones</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">Conversión sobre alcance</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">Engagement rate</th>
+                    <th scope="col" class="px-4 py-3 text-right font-medium">ROI</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200 text-gray-600">
+                  <tr>
+                    <th scope="row" class="px-4 py-3 text-left font-medium text-gray-900">Producto A</th>
+                    <td class="px-4 py-3 text-right">50 €</td>
+                    <td class="px-4 py-3 text-right">250</td>
+                    <td class="px-4 py-3 text-right">12.500 €</td>
+                    <td class="px-4 py-3 text-right font-medium text-indigo-700">1.875 €</td>
+                    <td class="px-4 py-3 text-right">0,179 %</td>
+                    <td class="px-4 py-3 text-right">6,57 %</td>
+                    <td class="px-4 py-3 text-right font-medium text-emerald-700">56,25 %</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="px-4 py-3 text-left font-medium text-gray-900">Producto B</th>
+                    <td class="px-4 py-3 text-right">120 €</td>
+                    <td class="px-4 py-3 text-right">170</td>
+                    <td class="px-4 py-3 text-right">20.400 €</td>
+                    <td class="px-4 py-3 text-right font-medium text-indigo-700">3.060 €</td>
+                    <td class="px-4 py-3 text-right">0,170 %</td>
+                    <td class="px-4 py-3 text-right">6,50 %</td>
+                    <td class="px-4 py-3 text-right font-medium text-emerald-700">178,18 %</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="px-4 py-3 text-left font-medium text-gray-900">Producto C</th>
+                    <td class="px-4 py-3 text-right">80 €</td>
+                    <td class="px-4 py-3 text-right">90</td>
+                    <td class="px-4 py-3 text-right">7.200 €</td>
+                    <td class="px-4 py-3 text-right font-medium text-indigo-700">1.080 €</td>
+                    <td class="px-4 py-3 text-right">0,150 %</td>
+                    <td class="px-4 py-3 text-right">6,50 %</td>
+                    <td class="px-4 py-3 text-right font-medium text-emerald-700">54,29 %</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
       </div>
     </div>
   </main>
